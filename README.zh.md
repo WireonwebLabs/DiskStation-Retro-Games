@@ -8,26 +8,25 @@
 
 <p align="center"><img src="https://img.shields.io/badge/Android-APK-brightgreen?style=flat-square" alt="Android APK" /> <img src="https://img.shields.io/github/v/release/WireonwebLabs/DiskStation-Retro-Games?style=flat-square&amp;label=version" alt="Latest version" /> <img src="https://img.shields.io/github/downloads/WireonwebLabs/DiskStation-Retro-Games/total?style=flat-square" alt="Downloads" /></p>
 
-**DiskStation** — Play classic 8-bit disk games, retro puzzles, and retro action adventures.
+**DiskStation** — 玩经典的 8 位磁盘游戏、复古谜题和复古动作冒险。
 
-[**⬇ Download DiskStation APK**](https://github.com/WireonwebLabs/DiskStation-Retro-Games/releases/download/v15/DiskStation-v15.apk) · [全部版本](https://github.com/WireonwebLabs/DiskStation-Retro-Games/releases) · [官方网站](https://wireonweblabs.netlify.app/app/diskstation)
+[**⬇ 下载 DiskStation APK**](https://github.com/WireonwebLabs/DiskStation-Retro-Games/releases/download/v15/DiskStation-v15.apk) · [全部版本](https://github.com/WireonwebLabs/DiskStation-Retro-Games/releases) · [官方网站](https://wireonweblabs.netlify.app/app/diskstation)
 
 <p align="center">
   <img src="assets/banner.webp" width="100%" alt="DiskStation banner" />
   <img src="assets/screenshot-1.png" width="230" alt="DiskStation screenshot 1" />
-  <img src="assets/screenshot-2.png" width="230" alt="DiskStation screenshot 2" />
+  <img src="assets/screenshot-2.webp" width="230" alt="DiskStation screenshot 2" />
   <img src="assets/screenshot-3.png" width="230" alt="DiskStation screenshot 3" />
-  <img src="assets/screenshot-4.png" width="230" alt="DiskStation screenshot 4" />
+  <img src="assets/screenshot-4.webp" width="230" alt="DiskStation screenshot 4" />
 </p>
 
 ## 功能亮点
 
-- **Key Features & Experience:** Curated Retro Collection: Access a broad variety of original 8-bit styled classics, including fantasy role-playing quests, maze puzzles, and side-scrolling action.
-- **Optimized Control Engine:** Enjoy precise virtual controls designed for low-latency input and smooth movement across modern displays.
-- **Seamless Progress Tracking:** Never lose your game progress.
-- **Lightweight Container:** Designed as an efficient, storage-friendly application that loads quickly and minimizes device battery draw.
-- **Strategy & Puzzles:** Grid-based logic games, numerical challenges, and maze navigation.
-- **Adventure & RPGs:** Inventory management, exploration loops, and character progression.
+- **优化控制引擎:** 享受专为低延迟输入和在现代显示器上平滑移动而设计的精确虚拟控制。
+- **无缝进度跟踪:** 永远不会丢失您的游戏进度。
+- **轻量级集装箱:** 设计为高效、存储友好的应用程序，可快速加载并最大限度地减少设备电池消耗。
+- **策略与谜题:** 基于网格的逻辑游戏、数值挑战和迷宫导航。
+- **冒险与角色扮演游戏:** 库存管理、探索循环和角色进展。
 
 ## 安装方法
 
@@ -40,4 +39,4 @@
 
 开发团队 [WireonwebLabs](https://wireonweblabs.netlify.app) · 支持邮箱: wireonweblabs@gmail.com
 
-<sub>关键词: diskstation, retro & arcade, android games, retro games, arcade, mobile gaming, apk download</sub>
+<sub>关键词: 磁盘站, 复古与街机, 安卓游戏, 复古游戏, 拱廊, 手机游戏, apk下载</sub>

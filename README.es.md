@@ -8,26 +8,25 @@
 
 <p align="center"><img src="https://img.shields.io/badge/Android-APK-brightgreen?style=flat-square" alt="Android APK" /> <img src="https://img.shields.io/github/v/release/WireonwebLabs/DiskStation-Retro-Games?style=flat-square&amp;label=version" alt="Latest version" /> <img src="https://img.shields.io/github/downloads/WireonwebLabs/DiskStation-Retro-Games/total?style=flat-square" alt="Downloads" /></p>
 
-**DiskStation** — Play classic 8-bit disk games, retro puzzles, and retro action adventures.
+**DiskStation** — Juega juegos clásicos de disco de 8 bits, rompecabezas retro y aventuras de acción retro.
 
-[**⬇ Download DiskStation APK**](https://github.com/WireonwebLabs/DiskStation-Retro-Games/releases/download/v15/DiskStation-v15.apk) · [Todas las versiones](https://github.com/WireonwebLabs/DiskStation-Retro-Games/releases) · [Sitio web](https://wireonweblabs.netlify.app/app/diskstation)
+[**⬇ Descargar DiskStation APK**](https://github.com/WireonwebLabs/DiskStation-Retro-Games/releases/download/v15/DiskStation-v15.apk) · [Todas las versiones](https://github.com/WireonwebLabs/DiskStation-Retro-Games/releases) · [Sitio web](https://wireonweblabs.netlify.app/app/diskstation)
 
 <p align="center">
   <img src="assets/banner.webp" width="100%" alt="DiskStation banner" />
   <img src="assets/screenshot-1.png" width="230" alt="DiskStation screenshot 1" />
-  <img src="assets/screenshot-2.png" width="230" alt="DiskStation screenshot 2" />
+  <img src="assets/screenshot-2.webp" width="230" alt="DiskStation screenshot 2" />
   <img src="assets/screenshot-3.png" width="230" alt="DiskStation screenshot 3" />
-  <img src="assets/screenshot-4.png" width="230" alt="DiskStation screenshot 4" />
+  <img src="assets/screenshot-4.webp" width="230" alt="DiskStation screenshot 4" />
 </p>
 
 ## Características
 
-- **Key Features & Experience:** Curated Retro Collection: Access a broad variety of original 8-bit styled classics, including fantasy role-playing quests, maze puzzles, and side-scrolling action.
-- **Optimized Control Engine:** Enjoy precise virtual controls designed for low-latency input and smooth movement across modern displays.
-- **Seamless Progress Tracking:** Never lose your game progress.
-- **Lightweight Container:** Designed as an efficient, storage-friendly application that loads quickly and minimizes device battery draw.
-- **Strategy & Puzzles:** Grid-based logic games, numerical challenges, and maze navigation.
-- **Adventure & RPGs:** Inventory management, exploration loops, and character progression.
+- **Motor de control optimizado:** Disfrute de controles virtuales precisos diseñados para entradas de baja latencia y movimientos fluidos en pantallas modernas.
+- **Seguimiento continuo del progreso:** Nunca pierdas el progreso de tu juego.
+- **Contenedor liviano:** Diseñado como una aplicación eficiente y fácil de almacenar que se carga rápidamente y minimiza el consumo de batería del dispositivo.
+- **Estrategia y rompecabezas:** Juegos de lógica basados ​​en cuadrículas, desafíos numéricos y navegación por laberintos.
+- **Aventura y juegos de rol:** Gestión de inventario, bucles de exploración y progresión de personajes.
 
 ## Cómo instalar
 
@@ -40,4 +39,4 @@
 
 Creado por [WireonwebLabs](https://wireonweblabs.netlify.app) · Soporte: wireonweblabs@gmail.com
 
-<sub>Palabras clave: diskstation, retro & arcade, android games, retro games, arcade, mobile gaming, apk download</sub>
+<sub>Palabras clave: estación de disco, retro y arcade, juegos de android, juegos retro, arcada, juegos móviles, descargar apk</sub>

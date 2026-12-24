@@ -15,14 +15,13 @@
 <p align="center">
   <img src="assets/banner.webp" width="100%" alt="DiskStation banner" />
   <img src="assets/screenshot-1.png" width="230" alt="DiskStation screenshot 1" />
-  <img src="assets/screenshot-2.png" width="230" alt="DiskStation screenshot 2" />
+  <img src="assets/screenshot-2.webp" width="230" alt="DiskStation screenshot 2" />
   <img src="assets/screenshot-3.png" width="230" alt="DiskStation screenshot 3" />
-  <img src="assets/screenshot-4.png" width="230" alt="DiskStation screenshot 4" />
+  <img src="assets/screenshot-4.webp" width="230" alt="DiskStation screenshot 4" />
 </p>
 
 ## Features
 
-- **Key Features & Experience:** Curated Retro Collection: Access a broad variety of original 8-bit styled classics, including fantasy role-playing quests, maze puzzles, and side-scrolling action.
 - **Optimized Control Engine:** Enjoy precise virtual controls designed for low-latency input and smooth movement across modern displays.
 - **Seamless Progress Tracking:** Never lose your game progress.
 - **Lightweight Container:** Designed as an efficient, storage-friendly application that loads quickly and minimizes device battery draw.
